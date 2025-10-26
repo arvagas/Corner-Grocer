@@ -1,0 +1,3 @@
+﻿  CornerGrocer.cpp
+C:\Users\arvag\Dropbox\Documents\College\SNHU\CS210\ProjectThree\ProjectThree\CornerGrocer.cpp(114,34): warning C4101: 'e': unreferenced local variable
+  ProjectThree.vcxproj -> C:\Users\arvag\Dropbox\Documents\College\SNHU\CS210\ProjectThree\x64\Debug\ProjectThree.exe
